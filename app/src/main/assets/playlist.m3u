@@ -1,0 +1,486 @@
+#EXTM3U
+#PLAYLIST:KRD Online TV (krdvip.net)
+#EXTINF:-1 tvg-name="adventure earth ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYz4DM8v_mjbzBNJ0ESUaYI-_msCT8g2VPBoIhqqGmCg&s=10" group-title="Live TV / General",adventure earth ᴴᴰ
+https://autentic-adventure-earth-1-gb.lg.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="arte ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK30QpoJt940S1OXkI3enr2nYMVWgnymPMBC6j1Pdy4g&s=10" group-title="Live TV / General",arte ᴴᴰ
+https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC DRAMA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBWtjzFfwqNw4QbKBjlOrFvKBbU6jaT8QKPnYqwURjVA&s=10" group-title="Live TV / General",BBC DRAMA
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Eartch ᴴᴰ" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="Live TV / General",BBC Eartch ᴴᴰ
+http://88.212.15.29/live/test_bbc_eartch_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC ONE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT0_VMyYLy1Bq54_f88uhLfbx_DVesCk2azCwq8Z8Rtw&s=10" group-title="Live TV / General",BBC ONE
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Two" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR-66JppdFtICYPC_id5VN8usE1sEnM6_4tpa9kjFstA&s=10" group-title="Live TV / General",BBC Two
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="BFM TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTINFiO9paTFAem0cCPVsuzTR37UWCYpBBlWGQhs-W_lw&s=10" group-title="Live TV / General",BFM TV
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-name="CGTN Doc ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXYH0HTk1xdTxMaxD_OzTASFw8cvJ03iVWnsfc8nZdjg&s=10" group-title="Live TV / General",CGTN Doc ᴴᴰ
+http://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+#EXTINF:-1 tvg-name="CGTN ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXYH0HTk1xdTxMaxD_OzTASFw8cvJ03iVWnsfc8nZdjg&s=10" group-title="Live TV / General",CGTN ᴴᴰ
+http://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master1080p.m3u8
+#EXTINF:-1 tvg-name="Docu Bby ᴴᴰ" tvg-logo="https://i.imgur.com/OGyeLLR.png" group-title="Live TV / General",Docu Bby ᴴᴰ
+https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
+#EXTINF:-1 tvg-name="Docu Box ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZUtL_UQwtrmyyxLRwtLcHjgzYjyY-iICmcaZu96ZxOg&s=10" group-title="Live TV / General",Docu Box ᴴᴰ
+https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="France 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ2gj5URVRu3sbc1Ur6VD2d_5l-Vj8zaoMO5caf67SRw&s=10" group-title="Live TV / General",France 2
+https://ameditv.ai.studio/api/proxy?url=http://149.62.177.107:9999/France_2/index.m3u8
+#EXTINF:-1 tvg-name="France_3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwF8SMluYGgcaadf8HzUpceqenTnayag26h_OBMCWjIg&s=10" group-title="Live TV / General",France_3
+https://ameditv.ai.studio/api/proxy?url=http://149.62.177.107:9999/France_3/index.m3u8
+#EXTINF:-1 tvg-name="France_4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3b7ZehUtw2aKmdfCzQ_oatOIJzegd73nGgZ798Kr5A&s=10" group-title="Live TV / General",France_4
+https://ameditv.ai.studio/api/proxy?url=http://149.62.177.107:9999/France_4/index.m3u8
+#EXTINF:-1 tvg-name="France_5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqwi1_AThbD4n2HiZKeGvrjtzD-xyMVq7FkHgVp0wlsw&s=10" group-title="Live TV / General",France_5
+https://ameditv.ai.studio/api/proxy?url=http://149.62.177.107:9999/France_5/index.m3u8
+#EXTINF:-1 tvg-name="NATIONAL GEO WILD ᴴᴰ" tvg-logo="https://images.seeklogo.com/logo-png/33/1/nat-geo-wild-logo-png_seeklogo-333045.png" group-title="Live TV / General",NATIONAL GEO WILD ᴴᴰ
+http://hls127.freeott.top:8080/Nat_Geo_Wild_SD/video.m3u8
+#EXTINF:-1 tvg-name="tv5 monde ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_a0JhX_PzrpqMr9nKtIMfH6JQpGczJbs-TpZebAUS0w&s=10" group-title="Live TV / General",tv5 monde ᴴᴰ
+http://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
+#EXTINF:-1 tvg-name="Wild Earth ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQrmnHMJNdkfNMfqMb4S9eD9Y0aD6aqzW70TXqJbAJsg&s=10" group-title="Live TV / General",Wild Earth ᴴᴰ
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1 tvg-name="Wild ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmjByaFeAMxboDRA7QOltGQ62OAaH9I6HMixygKb5aNw&s=10" group-title="Live TV / General",Wild ᴴᴰ
+http://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476/variant/22100058.m3u8
+#EXTINF:-1 tvg-name="ajyal ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFzmUUHpwzFxQQERh67USSVcR8ym2ziacTnA7ZO4ekKQ&s=10" group-title="Live TV / Arabic",ajyal ᴴᴰ
+http://htvajyal.mada.ps:8888/ajyal/index.m3u8
+#EXTINF:-1 tvg-name="Al Saudiya" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtf4PC2VXd4iYs0He20clKQohXfn7NNGQBZjkeyS_wRQ&s=10" group-title="Live TV / Arabic",Al Saudiya
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
+#EXTINF:-1 tvg-name="AL SHARQIYA HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMDCsR-RPcCNQrbY1CrW4zXjdALlXWPXm52voei4yZ0w&s=10" group-title="Live TV / Arabic",AL SHARQIYA HD
+https://ameditv.ai.studio/api/proxy?url=http://ns8.indexforce.com:1935/alsharqiyalive/mystream/playlist.m3u8
+#EXTINF:-1 tvg-name="alghad ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNXlcRnsX8qNu6w-Z4Oqff1s03Z0F2WHde2TkmdSd9QQ&s=10" group-title="Live TV / Arabic",alghad ᴴᴰ
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+#EXTINF:-1 tvg-name="AlJazeera Documentary ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0UL3eoWl2JGKgjkCoOrKlCMQ86gJXI-ry2OkK6qke0Q&s=10" group-title="Live TV / Arabic",AlJazeera Documentary ᴴᴰ
+https://live-hls-web-ajd.getaj.net/AJD/01.m3u8
+#EXTINF:-1 tvg-name="alRayan ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTi6jJ2u3ZOALKktzGlDcYv0uYnYXBW5TxJV6c9u73fQ&s=10" group-title="Live TV / Arabic",alRayan ᴴᴰ
+https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="alsharq discovery ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2NSHTTNPU_XUt_iCNhWiNatZe1czircDSxjepEXqPuQ&s=10" group-title="Live TV / Arabic",alsharq discovery ᴴᴰ
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/asharqdiscoverypublish/asharqd_source/chunks_dvr.m3u8
+#EXTINF:-1 tvg-name="alsharq documentary ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTenZ0DbB5_XSZkPkTDw9LEzdQDQuswHYNbDe-d0JPXAw&s=10" group-title="Live TV / Arabic",alsharq documentary ᴴᴰ
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/asharqdocumentarypublish/asharqdocumentary_source/chunks_dvr.m3u8
+#EXTINF:-1 tvg-name="Dijlah ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpb8gZZhjqvNCpxP8em0ttThU-kCTWlwkfYeYT1TzqGw&s=10" group-title="Live TV / Arabic",Dijlah ᴴᴰ
+https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:-1 tvg-name="jordan TV ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR51zwgho4Dsdny8Xp9yRvcZMIZ_-7xnR__clsHoV8EBw&s=10" group-title="Live TV / Arabic",jordan TV ᴴᴰ
+https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
+#EXTINF:-1 tvg-name="Kuait TV ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwdj5Q-VCddD5EHUrF1LH_A8hpCwtowWUZ1bhI-hts7g&s=10" group-title="Live TV / Arabic",Kuait TV ᴴᴰ
+http://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="MBC Bollywood" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm0IZvBXiBb7ue6-2WBirwFlLMpKOj4zVbR8d0uj87lA&s=10" group-title="Live TV / Arabic",MBC Bollywood
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-name="MBC Drama" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0BRCPsdUda74SgrAE0dfhFC6D6L_1sIEQkWDJRFBqnA&s=10" group-title="Live TV / Arabic",MBC Drama
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+#EXTINF:-1 tvg-name="MBC Iraq" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuHtsFojuoqR0l0_AGxowsvvCIw2KnFzkXR5rMPpckAg&s=10" group-title="Live TV / Arabic",MBC Iraq
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+#EXTINF:-1 tvg-name="MBC Persia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZLGjeRbeuaA1BG_OLgL04psekfG07YvF_NiwSAJ4FpQ&s=10" group-title="Live TV / Arabic",MBC Persia
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+#EXTINF:-1 tvg-name="MBC1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDBa1TsbJqpjNbcgNMmDMXtOHCC-kJSN0sPhiZDj7dgA&s=10" group-title="Live TV / Arabic",MBC1
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+#EXTINF:-1 tvg-name="MBC4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJp8qYhOvhlTvEinI0Ckyj9zh7ke15LG6oDIknLDkO_w&s=10" group-title="Live TV / Arabic",MBC4
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-name="MBC5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKZL0KPHkk4ubO-VLeCPRWcjuhnHAj1GdmXovNlx8-2w&s=10" group-title="Live TV / Arabic",MBC5
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-name="MiX ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtBl99Bx-jiGAqUajwbgzXIucOqeE0tkTJPJtK4llldA&s=10" group-title="Live TV / Arabic",MiX ᴴᴰ
+https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTINF:-1 tvg-name="Saudi TV ᴴᴰ" tvg-logo="https://saudipedia.com/var/site/storage/images/1/9/7/7/3827791-1-eng-GB/08ed4bfca998-70832.jpg" group-title="Live TV / Arabic",Saudi TV ᴴᴰ
+https://ameditv.ai.studio/api/proxy?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
+#EXTINF:-1 tvg-name="Syria TV ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrUWDkJEAoxuU5vc4jaQd8EYSEaGWur4LcacZGYeZpAw&s=10" group-title="Live TV / Arabic",Syria TV ᴴᴰ
+http://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TRT Arabic HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm1DVW44efdqZfFYm8Ztvu4Md3KGTIJFKzpt9eQ_zJZA&s" group-title="Live TV / Arabic",TRT Arabic HD
+https://tv-trtarabi.medya.trt.com.tr/master_1440.m3u8
+#EXTINF:-1 tvg-name="4U TV ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGd58Z86pyCD_jZaRFwPQvYxhKMSqMx8Ys_UGQwYUTvg&s" group-title="Live TV / Persian",4U TV ᴴᴰ
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Avang ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgJzCqixqRPcDtCtWpoAzjRUSt04xkBIHphbye3aiIPw&s=10" group-title="Live TV / Persian",Avang ᴴᴰ
+https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="GEM DOC ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fd/GEM-logo-standard.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Live TV / Persian",GEM DOC ᴴᴰ
+https://northtelecom.b-cdn.net/GEMDOCUMENTARYHD/1_1001_Video.m3u8
+#EXTINF:-1 tvg-name="GEM Movies ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqCLlq73l2fVXd83MTGZq5FPicxEO7_70cXD9_boW3PA&s=10" group-title="Live TV / Persian",GEM Movies ᴴᴰ
+https://northtelecom.b-cdn.net/GEMFILM/1_1001_Video.m3u8
+#EXTINF:-1 tvg-name="GEM NATIONAL ᴴᴰ" tvg-logo="https://www.grantforward.com/sponsor_image/20241106195021_af48755a6d0c21efc0db7dc37a24be86.png" group-title="Live TV / Persian",GEM NATIONAL ᴴᴰ
+https://northtelecom.b-cdn.net/GEMNATURESD/1_1001_Video.m3u8
+#EXTINF:-1 tvg-name="Grand Cinmea ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStr8lea-YIXJD-oi6WGG563wS3H0sdmVlpa4k6bolBvA&s=10" group-title="Live TV / Persian",Grand Cinmea ᴴᴰ
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="IRIB 4K" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjFRNKUyHuDPJ7UdeqSNXF0HuN2OMPNN2YsPRfkKDONg&s=10" group-title="Live TV / Persian",IRIB 4K
+https://ameditv.ai.studio/api/proxy?url=https://live-aburayhan1109.telewebion.ir/ek/faratar/live/2160p/index.m3u8
+#EXTINF:-1 tvg-name="irib TV1 ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEDYPyiw8k-LIR1I3K10FfJU0He8HLs4X8Ns1VN1vjuw&s=10" group-title="Live TV / Persian",irib TV1 ᴴᴰ
+https://live-aburayhan1111.telewebion.ir/ek/tv1/live/1080p/index.m3u8
+#EXTINF:-1 tvg-name="irib TV2 ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrTNBLgxvZW6hb6gzQVsFxGGk9-PtTnDVx0Xp-jni8FQ&s=10" group-title="Live TV / Persian",irib TV2 ᴴᴰ
+https://live-aburayhan1111.telewebion.ir/ek/tv2/live/1080p/index.m3u8
+#EXTINF:-1 tvg-name="irib TV3 ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCm9MWvnW2vVTfXgf1D2CI8vrALshWGY7qRlezGkK2PA&s=10" group-title="Live TV / Persian",irib TV3 ᴴᴰ
+https://live-aburayhan1102.telewebion.ir/ek/tv3/live/1080p/index.m3u8
+#EXTINF:-1 tvg-name="Nasim ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOg3CbOAi1IlWbduIZe0N2zTQWShy2h3iOzaffg06iVg&s=10" group-title="Live TV / Persian",Nasim ᴴᴰ
+https://live-aburayhan1112.telewebion.ir/ek/nasim/live/1080p/index.m3u8
+#EXTINF:-1 tvg-name="Radio Javan ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-QlmIOh1qny2TTTTxwQ6n4XEi5jbhrWdmA0pPQZSzAw&s=10" group-title="Live TV / Persian",Radio Javan ᴴᴰ
+https://rjtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Afarin Baxcha ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCTgZRZosxJIYACO8_kTsN9tIn4jiJH0fqUNfDmumVDw&s=10" group-title="Live TV / Kids",Afarin Baxcha ᴴᴰ
+https://ameditv.ai.studio/api/proxy?url=http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Afarin Kids ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCTgZRZosxJIYACO8_kTsN9tIn4jiJH0fqUNfDmumVDw&s=10" group-title="Live TV / Kids",Afarin Kids ᴴᴰ
+https://ameditv.ai.studio/api/proxy?url=http://afarinTV.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="duck Kids" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFhXjPZIqNb8bYZHxaphseNgw7u2TYjkGF2BVI0_gXLQ&s=10" group-title="Live TV / Kids",duck Kids
+https://ameditv.ai.studio/api/proxy?url=https://dash3.antik.sk/live/duck_tv/index.m3u8
+#EXTINF:-1 tvg-name="GEM KIDS ᴴᴰ" tvg-logo="https://gemkidsinternational.com/assets/img/pre.png" group-title="Live TV / Kids",GEM KIDS ᴴᴰ
+https://northtelecom.b-cdn.net/GEMKIDS/1_1001_Video.m3u8
+#EXTINF:-1 tvg-name="HODHOD ᴴᴰ" tvg-logo="https://hodhodfarsi.ir/assets/icons/logo/hodhod.png" group-title="Live TV / Kids",HODHOD ᴴᴰ
+https://northtelecom.b-cdn.net/hodhodtv.m3u8
+#EXTINF:-1 tvg-name="Kidco kids ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnl0kTpRXq-bNthc_HKrIuZuEyCngHjL4XWd9zaovSSQ&s=10" group-title="Live TV / Kids",Kidco kids ᴴᴰ
+http://avrstream.com:1935/live/kidcohd/playlist.m3u8
+#EXTINF:-1 tvg-name="Minika Kids ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTCUvwTX0Rx4-LB_ybGAMPnqPiulNfLfjGESeXA5caMQ&s=10" group-title="Live TV / Kids",Minika Kids ᴴᴰ
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
+#EXTINF:-1 tvg-name="Minikago cocuk ᴴᴰ" tvg-logo="https://images.seeklogo.com/logo-png/52/2/minika-cocuk-logo-png_seeklogo-520742.png" group-title="Live TV / Kids",Minikago cocuk ᴴᴰ
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8
+#EXTINF:-1 tvg-name="PBS KIDS ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLGYiAdfK3MzVKW-XAfibrlo84-aL92_5byqlsuq5LLg&s=10" group-title="Live TV / Kids",PBS KIDS ᴴᴰ
+http://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
+#EXTINF:-1 tvg-name="Spi kids ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm16iDelzPudh-vuS7Anvzp6nhFuaVSczZm0sJYUkqOQ&s=10" group-title="Live TV / Kids",Spi kids ᴴᴰ
+https://live20.bozztv.com/giatv/giatv-spikids4k2025/spikids4k2025/chunks.m3u8
+#EXTINF:-1 tvg-name="Tom and Jery ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQkfv5IRnL0jdjHXr9kx7EIvEKiE90kNCQl78UegCY6g&s=10" group-title="Live TV / Kids",Tom and Jery ᴴᴰ
+https://ameditv.ai.studio/api/proxy?url=http://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+#EXTINF:-1 tvg-name="Zarok Sorani ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgyF8ZuYKI_FG1RZrIlnGh851BEv3hlzqCxbrB6jTx8g&s=10" group-title="Live TV / Kids",Zarok Sorani ᴴᴰ
+https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8
+#EXTINF:-1 tvg-name="Znar Kids ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2oz7-ZeE80OU3aoJuffnOdRDCIREDooP_HYR1Y3ekGA&s=10" group-title="Live TV / Kids",Znar Kids ᴴᴰ
+https://live20.bozztv.com/giatv/giatv-znarkids/znarkids/chunks.m3u8
+#EXTINF:-1 tvg-name="ZooMoo ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZQlb5CAmd0vv2MiplCjcp8-PLUtb53NOVnPzSogBG9Q&s=10" group-title="Live TV / Kids",ZooMoo ᴴᴰ
+http://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="4KURD ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKonU489QV7-5q2vQENrJnaZLN1m-74UKsSSPbLzou-oP29QxvSoZofIy5&s=10" group-title="Live TV / Kurdish",4KURD ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Avar ᴴᴰ" tvg-logo="https://play-lh.googleusercontent.com/fzm52QU5w0cQq_UaJ2rRvT7Lk6qhyvlg4KjZfeILdLCSiaxRl2ETN_qxr7U5Pvgtmpe-LOCBrWpOSAr2AXwthg=w526-h296-rw" group-title="Live TV / Kurdish",Avar ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://avr.host247.net/live/AvarTv/playlist.m3u8
+#EXTINF:-1 tvg-name="Barin Doc  ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",Barin Doc  ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://87.98.145.107/edge/streambarin-doc/chunks.m3u8
+#EXTINF:-1 tvg-name="Barin Family ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",Barin Family ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://baskhd.ddns.net:40/live/BarinfamilyHD/index.m3u8
+#EXTINF:-1 tvg-name="Derin ᴴᴰ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/derin.png" group-title="Live TV / Kurdish",Derin ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://baskhd.ddns.net:40/live/Derin/index.m3u8
+#EXTINF:-1 tvg-name="Gali Kurdistan ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8JClNUJHVPpZO3Yy1tyrMopoy-A9tRtH5XWvCvNUKPA&s=10" group-title="Live TV / Kurdish",Gali Kurdistan ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://live.host247.net/gk/gksat/playlist.m3u8
+#EXTINF:-1 tvg-name="GK PLUS ᴴᴰ" tvg-logo="https://play-lh.googleusercontent.com/NxMXgHL_wcmBgBSSanBQPoAhUft0dz7UP3EAth9Y3rtvUR3A1tpycBa5PEYZ0-qh0o7cM7dH4IGWtr8C-NsuHQ" group-title="Live TV / Kurdish",GK PLUS ᴴᴰ
+https://live.host247.net/gk/gkplus/playlist.m3u8
+#EXTINF:-1 tvg-name="infinity ᴴᴰ" tvg-logo="https://images-platform.99static.com//zu2c9Xp1n165IJV2Ei90TZU4bZA=/1058x1066:1928x1935/fit-in/590x590/99designs-contests-attachments/138/138866/attachment_138866070" group-title="Live TV / Kurdish",infinity ᴴᴰ
+https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="irib kurdistan" tvg-logo="https://www.parsatv.com/index_files/channels/kordestan.png" group-title="Live TV / Kurdish",irib kurdistan
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://cdn.karwan.tv/wallatv/index.m3u8https://live-aburayhan1108.telewebion.ir/ek/kordestan/live/1080p/index.m3u8
+#EXTINF:-1 tvg-name="Kahk  ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgi-UNPS9aLTWAGJmnLOmReldyM-PsAk8N16cGEFdl9w&s=10" group-title="Live TV / Kurdish",Kahk  ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
+#EXTINF:-1 tvg-name="Kirkuk ᴴᴰ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/kirkuk-1.png" group-title="Live TV / Kurdish",Kirkuk ᴴᴰ
+https://live.kirkuklive.live/hls/stream/index.m3u8
+#EXTINF:-1 tvg-name="Komala TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbYX1yteAEXAmPZVrlEIkAk3ATj0lXq6ZppCX-aOPNog&s=10" group-title="Live TV / Kurdish",Komala TV
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://komhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Kurd Channel ᴴᴰ" tvg-logo="https://yt3.googleusercontent.com/RihQd8lOLF5H8i-PhAK1tfij3RUEdANdFYIEWl5iM_W3qGMpVs1WDfs3f_G_yW-XPHie9YFj5g=s900-c-k-c0x00ffffff-no-rj" group-title="Live TV / Kurdish",Kurd Channel ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://kurdchhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Kurdistan ᴴᴰ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/kurdstan-tv.png" group-title="Live TV / Kurdish",Kurdistan ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Kurdmax HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRhS9bmjLHKM4O4-ERg9kZtqgnDlo-puZlT4KFxT4nog&s=10" group-title="Live TV / Kurdish",Kurdmax HD
+https://ameditv.ai.studio/api/proxy?url=https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8?sangartv
+#EXTINF:-1 tvg-name="Kurdmax ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREo-1x3bbyq4xG19y3NT-WbFUWYlgO7ULlcCpb2Ti4ew&s=10" group-title="Live TV / Kurdish",Kurdmax ᴴᴰ
+https://stream.kurdmax.tv
+#EXTINF:-1 tvg-name="Kurdsat ᴴᴰ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/kurdsat.png" group-title="Live TV / Kurdish",Kurdsat ᴴᴰ
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-name="Mix Kurdy ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIZBDLYJ4QPXXGq2bWKgkzLQc1qV00h2ALBVc7ogByqg&s=10" group-title="Live TV / Kurdish",Mix Kurdy ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://avrstream.com:1935/live/Mix-kurdy/playlist.m3u8
+#EXTINF:-1 tvg-name="MMN Action ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",MMN Action ᴴᴰ
+http://mmn.mypsx.net:1935/live/mmnhdaction/index.m3u8
+#EXTINF:-1 tvg-name="MMN Documentary ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",MMN Documentary ᴴᴰ
+https://ameditv.ai.studio/api/proxy?url=http://mmn.mypsx.net:1935/live/mmnhddocumentary/index.m3u8
+#EXTINF:-1 tvg-name="MMN Movies ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",MMN Movies ᴴᴰ
+http://mmn.mypsx.net:1935/live/mmnhdmovies/playlist.m3u8
+#EXTINF:-1 tvg-name="MMN ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",MMN ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://mmn.mypsx.net:1935/live/mmnhddshow/index.m3u8
+#EXTINF:-1 tvg-name="New Action ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",New Action ᴴᴰ
+https://cdn.karwan.tv/bnar-action/index.m3u8
+#EXTINF:-1 tvg-name="New Family ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",New Family ᴴᴰ
+https://cdn.karwan.tv/bnar-family/index.m3u8
+#EXTINF:-1 tvg-name="New Movies ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",New Movies ᴴᴰ
+https://cdn.karwan.tv/bnar-movies/index.m3u8
+#EXTINF:-1 tvg-name="Nucha  ᴴᴰ" tvg-logo="https://i.postimg.cc/66m13Rjc/20260624-131338.png" group-title="Live TV / Kurdish",Nucha  ᴴᴰ
+https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
+#EXTINF:-1 tvg-name="One Plus HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0UmgHO4IGvG4kT6kRowTSUBUuK2N4gaibxfuRHKCDbQ&s=10" group-title="Live TV / Kurdish",One Plus HD
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://lbgo.bozztv.com/ssh101/ssh101/oneplus4k/chunks.m3u8
+#EXTINF:-1 tvg-name="Payam ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwZm-5kendAuG93FwikYl_qJEvK4LNYbwh3CwY8Z4Agg&s=10" group-title="Live TV / Kurdish",Payam ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://ameditv.ai.studio/api/proxy?url=https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
+#EXTINF:-1 tvg-name="Qalat tv HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIqmYvUwaXN-CxHmdPlh9Ge-ZTSRJmuHhIGQ&s" group-title="Live TV / Kurdish",Qalat tv HD
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://213.32.255.86:1935/live/Qellat_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Ranya City" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnOiTWQqYX9iYrpPYYbmO0ah90Bi9-yaTb-_8RSsOg4g&s" group-title="Live TV / Kurdish",Ranya City
+https://ameditv.ai.studio/api/proxy?url=http://avr.host247.net/Ranya/RanyaCity/playlist.m3u8
+#EXTINF:-1 tvg-name="RANYA TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsDawKjLvnrMaJdO9sf1vft8tQhph7LtW4yFFvRih9qw&s" group-title="Live TV / Kurdish",RANYA TV
+https://ameditv.ai.studio/api/proxy?url=https://ranyatv.avrstream.com/RanyaTV/playlist.m3u8
+#EXTINF:-1 tvg-name="RED  ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP15rmeStm9JHUPOLGoICz_vkMWCNaJGUobRz4A37fSazASOLbAz5C9Lc&s=10" group-title="Live TV / Kurdish",RED  ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://avrstream.com:1935/live/REDTV/index.m3u8
+#EXTINF:-1 tvg-name="SHAR TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMv3bYV9fkXycf2YexAKivrnFUvkbqJ7vus8CpJNO3S56tLVJDkcM5OE&s=10" group-title="Live TV / Kurdish",SHAR TV
+https://ameditv.ai.studio/api/proxy?url=http://avrstream.com:1935/live/SHARTV/playlist.m3u8
+#EXTINF:-1 tvg-name="SHNA TV" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",SHNA TV
+https://ameditv.ai.studio/api/proxy?url=http://shnatv.ddns.net:1935/live/shnatv/playlist.m3u8
+#EXTINF:-1 tvg-name="Soran Entertainment ᴴᴰ" tvg-logo="https://yt3.googleusercontent.com/fnlOclpn4TPCxmCTF6NryvufnHBa6nuweGFDUoYRXf1byorWRb9ZcAJI0DNNCfY8d_t-phm1=s900-c-k-c0x00ffffff-no-rj" group-title="Live TV / Kurdish",Soran Entertainment ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
+#EXTINF:-1 tvg-name="SPEDA ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/Speda_TV_Logo.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Live TV / Kurdish",SPEDA ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://31.43.191.125:8080/live/restream/restream/25208.m3u8
+#EXTINF:-1 tvg-name="SUPER TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUEqQtyob67Po8MiAIZ8cVnhrb2T6sX6A0zZX6TdqOpyLqRxdXcGXK2Gj5&s=10" group-title="Live TV / Kurdish",SUPER TV
+https://super.krd/live/tv.m3u8
+#EXTINF:-1 tvg-name="TRT KURDi ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn7xBKhegsegKhfxvx1jnn3Ysn68fcejVHYSle4ABvwsRxKsYvIchKl3Q&s=10" group-title="Live TV / Kurdish",TRT KURDi ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-name="Waar Media ᴴᴰ" tvg-logo="https://play-lh.googleusercontent.com/aKPl-HuizsCh1U3WS0pa86AkA4MTjF0I2EPpfsRFQH_CtO6e723ngYvq_a8zZMspVj-aeY10EaoGgG5QXipJ" group-title="Live TV / Kurdish",Waar Media ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
+#EXTINF:-1 tvg-name="Walla ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Kurdish",Walla ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://cdn.karwan.tv/wallatv/index.m3u8
+#EXTINF:-1 tvg-name="Welat ᴴᴰ" tvg-logo="https://yt3.googleusercontent.com/_laY0R4yVfeK2cuyVzQiqLdKWPOrTzWiiazSqwn1JD-uM1dFA7J-SmS7PUufdmwLz5OVoR55DA=s900-c-k-c0x00ffffff-no-rj" group-title="Live TV / Kurdish",Welat ᴴᴰ
+http://stream.welattv.net:1935/welat/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Zagros 24  ᴴᴰ" tvg-logo="https://zagros24.net/wp-content/uploads/2026/02/222-scaled.png" group-title="Live TV / Kurdish",Zagros 24  ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24-avc1_2500000=10002,mp4a_128000=20000.m3u8
+#EXTINF:-1 tvg-name="A HABER ᴴᴰ" tvg-logo="https://iahbr.tmgrup.com.tr/tmdcore/v1/images/logo.png" group-title="Live TV / News",A HABER ᴴᴰ
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p.m3u8
+#EXTINF:-1 tvg-name="AL Arabia hadath ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh2ZOole-C2jOtc8AJ1o4G8ZyF8q1DdZRyVXkfqRxoSA&s=10" group-title="Live TV / News",AL Arabia hadath ᴴᴰ
+https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadath_1080p/chunks.m3u8
+#EXTINF:-1 tvg-name="Al Arabiya ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGX_M6Q9e_H2zYRgFAWMm8AM9kZzfiqZxk-J6nl_Pwng&s=10" group-title="Live TV / News",Al Arabiya ᴴᴰ
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_720p/chunks.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera English ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Pst3QfRsXzjmI0L4CFGDmwWb4fJOsxJTuuteE6-InA&s=10" group-title="Live TV / News",Al Jazeera English ᴴᴰ
+https://live-hls-apps-aje-fa.getaj.net/AJE/01.m3u8
+#EXTINF:-1 tvg-name="Al sharqiya News  ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4eD_ajA07xWjs0G8RLtJbilshBLQUpxoHv1VBmkLpLA&s" group-title="Live TV / News",Al sharqiya News  ᴴᴰ
+http://ns8.indexforce.com:1935/alsharqiyalive/mystream/playlist.m3u8
+#EXTINF:-1 tvg-name="AlJazeera Mubasher ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0UL3eoWl2JGKgjkCoOrKlCMQ86gJXI-ry2OkK6qke0Q&s=10" group-title="Live TV / News",AlJazeera Mubasher ᴴᴰ
+https://live-hls-web-ajm.getaj.net/AJM/01.m3u8
+#EXTINF:-1 tvg-name="aljazeera ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0UL3eoWl2JGKgjkCoOrKlCMQ86gJXI-ry2OkK6qke0Q&s=10" group-title="Live TV / News",aljazeera ᴴᴰ
+https://live-hls-web-aja.getaj.net/AJA/01.m3u8
+#EXTINF:-1 tvg-name="AVA TV ᴴᴰ" tvg-logo="https://i.postimg.cc/VNY2Kq2r/20260624-215712.png" group-title="Live TV / News",AVA TV ᴴᴰ
+https://avam3.site/upload/ava.m3u8
+#EXTINF:-1 tvg-name="BBC ARABIC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-n5IRXcmUezThT8w5aY33LNOOswwSW-ntbYxSYRNTTg&s=10" group-title="Live TV / News",BBC ARABIC
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-name="BBC NEWS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVWncEaewJ3E_qUdwsCjJYePp5cKkimAecVoUR0e8rUg&s=10" group-title="Live TV / News",BBC NEWS
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-name="bbc news ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPEO_IeHLlSnolKnybYu2npQWsEqpQtEF8RosNexSaoQ&s=10" group-title="Live TV / News",bbc news ᴴᴰ
+https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
+#EXTINF:-1 tvg-name="Channel 8 ᴴᴰ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2024/01/cannel-8.png" group-title="Live TV / News",Channel 8 ᴴᴰ
+https://live.channel8.com/Channel8-Kurdish/tracks-v4a1/index.m3u8
+#EXTINF:-1 tvg-name="CNN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQns78KpGQHUKVK9I89XtxiRS2jJP7Qy-9SCJ7K9Gt2lw&s=10" group-title="Live TV / News",CNN
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-name="DW arabic ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfgaauYhz6Dy7S2uKSMabrOZDgWjXfZBaMypdA4vFFxQ&s=10" group-title="Live TV / News",DW arabic ᴴᴰ
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:-1 tvg-name="DW News ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBa04idwC0Cof2TcmgTFXv6oDWehcMQy2BcAlk7KRpbg&s=10" group-title="Live TV / News",DW News ᴴᴰ
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-name="france 24 Arabic ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQle79OtRystArl1k7DfnzCGuCdlTtjUF9vzfWr-TA_2Q&s=10" group-title="Live TV / News",france 24 Arabic ᴴᴰ
+https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-name="iran International ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKhjDvfCWnxttu0j00XvxjhQFaHrUJTo4Ce1sA-uYUQQ&s" group-title="Live TV / News",iran International ᴴᴰ
+http://dev-live.livetvstream.co.uk/LS-63503-4/chunklist_b1196000.m3u8
+#EXTINF:-1 tvg-name="Kurdistan 24 ᴴᴰ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/k-24.png" group-title="Live TV / News",Kurdistan 24 ᴴᴰ
+https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.-avc1_2500000=10002,mp4a_128000=20000.m3u8
+#EXTINF:-1 tvg-name="Kurdsat News ᴴᴰ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/kurdsat-news.png" group-title="Live TV / News",Kurdsat News ᴴᴰ
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS-avc1_400000=10000.m3u8
+#EXTINF:-1 tvg-name="RT ARABIC ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0QB6T4oyDTsRAyY9xXXePBkjoss5wFeolXmc0dmD20Q&s" group-title="Live TV / News",RT ARABIC ᴴᴰ
+https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-name="Rudaw ᴴᴰ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/rwdaw.png" group-title="Live TV / News",Rudaw ᴴᴰ
+https://live.rudaw.net/hls/rudaw-tv/master.m3u8
+#EXTINF:-1 tvg-name="SKY NEWS ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPs4zpgok1_ulgfh2_82Dy4M6zIonA_Jk0jg0FxK6KRg&s=10" group-title="Live TV / News",SKY NEWS ᴴᴰ
+https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
+#EXTINF:-1 tvg-name="Voa Persian ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvhoO1s7wat0WDTop6n11Zyk7LaDQUj-yoSrFr5maoZA&s=10" group-title="Live TV / News",Voa Persian ᴴᴰ
+http://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_1080.m3u8
+#EXTINF:-1 tvg-name="Amozhgary ᴴᴰ" tvg-logo="https://lh3.googleusercontent.com/YNFQ7A_GqqfwzneRZXX3zmOGxcTFyH-AOdCzEfmnlN4kZlv97pjIVhopBc54fgiSTQ" group-title="Live TV / Quran",Amozhgary ᴴᴰ
+https://app-live.org/live/3268334b/index.m3u8
+#EXTINF:-1 tvg-name="Bangawaz ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGncIgBDpD8xMOZysiY6dgbVlm3UoMp3ukFl5HkOC7cw&s=10" group-title="Live TV / Quran",Bangawaz ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://bangawaztv.ddns.net:40/live/bangawaztv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Bask  ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcBqtYt4wJl1F4gnM9brj4wx3D0yJN_iHNAgRzQvFzmg&s=10" group-title="Live TV / Quran",Bask  ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://baskhd.ddns.net:40/live/baskhd/playlist.m3u8
+#EXTINF:-1 tvg-name="Esra ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxDsH5rbAcgRrBg08RIo20rSCrdIy2sYL_Xo4ecm7blQ&s=10" group-title="Live TV / Quran",Esra ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://live20.bozztv.com/giatv/giatv-ESRAHD/ESRAHD/chunks.m3u8
+#EXTINF:-1 tvg-name="Farmoda ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Quran",Farmoda ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://avr.host247.net/live/FarmodaTV/playlist.m3u8
+#EXTINF:-1 tvg-name="imk Quran ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS62Kwu3KjtfRzDaR1IhMcoreVC0jUgDEgmep7E10NNSQ&s=10" group-title="Live TV / Quran",imk Quran ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://avrstream.com:1935/live/IMKQURANHD/playlist.m3u8
+#EXTINF:-1 tvg-name="iqra ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRReGIx1FwHR4sqGgxSNPp76v_sC_bhsIPptAUL3xT7w&s" group-title="Live TV / Quran",iqra ᴴᴰ
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist/0.m3u8
+#EXTINF:-1 tvg-name="Komall" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG05nGxOKMLKzl5DyZFTTF74NTIIMmyMrvJue6BUVwIyXJ1MDmMrn6arfv&s=10" group-title="Live TV / Quran",Komall
+https://lbgo.bozztv.com/ssh101/ssh101/onetvkomall/chunks.m3u8
+#EXTINF:-1 tvg-name="Mihrab ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_bpsue_qjtXL-naiVFPTmOkdMwClNaJGCM3a_J30S3g&s=10" group-title="Live TV / Quran",Mihrab ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://baskhd.ddns.net:40/live/MihrabTV/playlist.m3u8
+#EXTINF:-1 tvg-name="MMN Quran ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdkiYklpykY1gb8qB-6Va7d7Qv8l2UIdAh1mlISm9Gug&s" group-title="Live TV / Quran",MMN Quran ᴴᴰ
+http://mmn.mypsx.net:1935/live/mmnhdquran/chunklist.m3u8
+#EXTINF:-1 tvg-name="NOOR TV" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Quran",NOOR TV
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://183.bozztv.com/giatv/giatv-onetvnoor/onetvnoor/chunks.m3u8
+#EXTINF:-1 tvg-name="Quran Al Karem ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJP12RJbR1yuwLrytjQy_YlQnV-hEpjbNINjvYClyfFw&s=10" group-title="Live TV / Quran",Quran Al Karem ᴴᴰ
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="SADA ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDMZHZvnHXy4wCVt5Og6cFSpTQhgAhlWywX4sHel2Fig&s=10" group-title="Live TV / Quran",SADA ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://sada-hd.ddns.net:40/live/sadatv/index.m3u8
+#EXTINF:-1 tvg-name="Saudi For Sunnah ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQekbxWPN9RzGXaUAo3CgSYwvor3-qjrbOgxVTwK51fGg&s=10" group-title="Live TV / Quran",Saudi For Sunnah ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="UTV2 ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Quran",UTV2 ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://live20.bozztv.com/giatv/giatv-utv2_h88ottplayer/utv2_h88ottplayer/chunks.m3u8
+#EXTINF:-1 tvg-name="AVA SPORT ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_O5kvWkmwrVsR82EmYQa5ZAT3QW-4aH2FJ8Y1WSUM5w&s" group-title="Live TV / Sport",AVA SPORT ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/Ava_Sport/tracks-a1v1/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORT 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1pbk5GLUfcwTqOEW96A14qslqF4WXhOZREKWsV8TIJQ&s=10" group-title="Live TV / Sport",beIN SPORT 1
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://ayassport.776740.ir.cdn.ir/hls2/bein1.m3u8
+#EXTINF:-1 tvg-name="beIN SPORT 1" tvg-logo="https://images.seeklogo.com/logo-png/24/1/bein-sport-1-logo-png_seeklogo-249530.png" group-title="Live TV / Sport",beIN SPORT 1
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORT 2" tvg-logo="https://images.seeklogo.com/logo-png/24/1/bein-sport-1-logo-png_seeklogo-249530.png" group-title="Live TV / Sport",beIN SPORT 2
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORT 3" tvg-logo="https://images.seeklogo.com/logo-png/24/1/bein-sport-1-logo-png_seeklogo-249530.png" group-title="Live TV / Sport",beIN SPORT 3
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORT 4" tvg-logo="https://images.seeklogo.com/logo-png/24/1/bein-sport-1-logo-png_seeklogo-249530.png" group-title="Live TV / Sport",beIN SPORT 4
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-name="beIN SPORT 5" tvg-logo="https://images.seeklogo.com/logo-png/24/1/bein-sport-1-logo-png_seeklogo-249530.png" group-title="Live TV / Sport",beIN SPORT 5
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-name="Binar TV" tvg-logo="https://scontent.fisu6-3.fna.fbcdn.net/v/t1.6435-9/156947939_492531432151826_8971448353252929453_n.png?stp=dst-jpg_tt6&cstp=mx1080x1079&ctp=s1080x1079&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=jYQFAsCzV6QQ7kNvwFxLCRv&_nc_oc=Adq-Pu-laWguU_V93MkICQrguTtDP0SpFHMlLvJc4QO_m-iwJW2T8UGrUAipA0cYeL4&_nc_zt=23&_nc_ht=scontent.fisu6-3.fna&_nc_gid=NHGGhcgQOlzkIxI1cuRzlw&_nc_ss=7a289&oh=00_AQRsEGHnqDSYt04rByLoWXfO2lFm_IKuxOz--i6xc4cCyg&oe=6B0ECEF8" group-title="Live TV / Sport",Binar TV
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://lbgo.bozztv.com/ssh101/live/biner-zaxo/chunks.m3u8?lb_backend_hint=6
+#EXTINF:-1 tvg-name="FALCONE SPORT 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLmfz8iYHCx0q02-v1u5om2c5UjFQnhEJiju_vBCTS0g&s=10" group-title="Live TV / Sport",FALCONE SPORT 1
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-name="Falcone SPORT 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLmfz8iYHCx0q02-v1u5om2c5UjFQnhEJiju_vBCTS0g&s=10" group-title="Live TV / Sport",Falcone SPORT 2
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-name="Gawhar Sport HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh1yyZ8Du7_uWZ8ptfM04esEO_2yhgBxDK2rRzglbJkA&s=10" group-title="Live TV / Sport",Gawhar Sport HD
+https://cdn.karwan.tv/gewher-sport/index.m3u8
+#EXTINF:-1 tvg-name="GEM SPORT ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AiSYZzYFrEbH2kqVTMcIEm4zWN_86Zt_rlEZcTLkiCrJEytbq_ocizM_&s=10" group-title="Live TV / Sport",GEM SPORT ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://northtelecom.b-cdn.net/GEMSPORTHD.m3u8
+#EXTINF:-1 tvg-name="irib3 SPORT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF-RS-HBOROsis_8EFluyVs7D7kNT1C19mHeyR0T4Nig&s=10" group-title="Live TV / Sport",irib3 SPORT
+https://cp11.adabmedia.com/hls2/tv3test.m3u8
+#EXTINF:-1 tvg-name="MMN SPORT ᴴᴰ" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Live TV / Sport",MMN SPORT ᴴᴰ
+http://mmn.mypsx.net:1935/live/mmnhdsport/media.m3u8
+#EXTINF:-1 tvg-name="NRT SOPRT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkH6AkR7XCCKdyF6_S8h6bDxZ1BKA51A9s0oAs8Krs1g&s=10" group-title="Live TV / Sport",NRT SOPRT
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/nrt_sport/tracks-a1v1/index.m3u8
+#EXTINF:-1 tvg-name="NRT SPORT  ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvFd212V_-8TXY8Kz7FRiQmYezqcvlutF-zl11a5vyXw&s=10" group-title="Live TV / Sport",NRT SPORT  ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://hidden-water-bf2b.emana-ahmad11-eeb.workers.dev/
+#EXTINF:-1 tvg-name="Persiana SPORT 1  ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCEdUwwPfFToo2V0kZfdQ-w-BuOwiRUFcygj-QACmAqQ&s=10" group-title="Live TV / Sport",Persiana SPORT 1  ᴴᴰ
+https://cp11.adabmedia.com/hls2/persiana.m3u8
+#EXTINF:-1 tvg-name="Persiana SPORT 2  ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-dbeebGhSy4yb2X0IAohftyiKxPaMI5wmgCpavXT9CA&s=10" group-title="Live TV / Sport",Persiana SPORT 2  ᴴᴰ
+https://pepsi.abntv.live/hls/4spstream.m3u8
+#EXTINF:-1 tvg-name="Sports Grid ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd8PyZhYpCppzhoYBMSEHq7rZ5-fvAW8XkcYcohQML6g&s=10" group-title="Live TV / Sport",Sports Grid ᴴᴰ
+https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-name="Varzesh SPORT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSucAwUiQvRDkc1PnEG_AxfGfkPTI7YHH8cXVR77ML0xw&s=10" group-title="Live TV / Sport",Varzesh SPORT
+https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
+#EXTINF:-1 tvg-name="365TV ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Yw4_9hegcSqGGLaMF2iHWgS86xy4PAnRGMlJocUyiw&s=10" group-title="Live TV / Turkish",365TV ᴴᴰ
+https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
+#EXTINF:-1 tvg-name="A2TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6SfX1Cxw40f3tgKxlTXuAsY17QtS16exU9yamRjpxLA&s=10" group-title="Live TV / Turkish",A2TV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 tvg-name="ATV ᴴᴰ" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Atv_logo_2010.svg/3840px-Atv_logo_2010.svg.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Live TV / Turkish",ATV ᴴᴰ
+https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:-1 tvg-name="BBC First" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-AzJDGakSmci6mplUXgSJpq0igbSZeZ6D0TP6DaRp1A&s=10" group-title="Live TV / Turkish",BBC First
+http://88.212.7.14/live/bbc_first/index.m3u8
+#EXTINF:-1 tvg-name="CNBC-e" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Uztci0ycZj2rkPXXLngy2T5NEZSCMK8U0mMtCIlN1A&s=10" group-title="Live TV / Turkish",CNBC-e
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-name="Dost TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSwo1Wbeo93IiVBE1kMx--MIXrzkgz5GcCiYUKHjbmMg&s=10" group-title="Live TV / Turkish",Dost TV
+https://dost.stream.emsal.im/tv/live.m3u8
+#EXTINF:-1 tvg-name="EURO D HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmyzMkZ4OhGkWAkgnM4lu2feAIbN24_SNPWHWD3WjWzw&s=10" group-title="Live TV / Turkish",EURO D HD
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-name="Halk TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNK0s_4wYRbRVKgZAKumVv5MkUjZuUDn125LKKGDvmoQ&s=10" group-title="Live TV / Turkish",Halk TV
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:-1 tvg-name="kanal D ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/1/1c/KANALD_HD.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Live TV / Turkish",kanal D ᴴᴰ
+https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
+#EXTINF:-1 tvg-name="NTV ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAu2VFYMZo-9A28qpczsTttFzz4SKkOhwjexxRhEFxag&s=10" group-title="Live TV / Turkish",NTV ᴴᴰ
+http://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
+#EXTINF:-1 tvg-name="Show ᴴᴰ" tvg-logo="https://play-lh.googleusercontent.com/lqQ8Ck8O-gs-s0H4JgOQS1hjT3HDbf6Utn2bKkna5ivFav1KaG7YYqR1Pk7X8WpYTT9ONmtM9tsRJLctCbsX4eE" group-title="Live TV / Turkish",Show ᴴᴰ
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:-1 tvg-name="TGRT Haber" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrJ8ux6cFcKBhTCkEzZonNOcMrMcRWafHh8Fe-Roc97g&s=10" group-title="Live TV / Turkish",TGRT Haber
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-name="TRT 1 ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzS4D7_FqaPU503vZabfSo1Yi2jWYQEY9tzgv-uFb5Ew&s=10" group-title="Live TV / Turkish",TRT 1 ᴴᴰ
+https://tv-trt1.medya.trt.com.tr/master_1440.m3u8
+#EXTINF:-1 tvg-name="TRT AVAZ ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWkDX7Pc-lCg2qszoYzbppZgDbQGk_oNEqZ8Sn7vnk1Q&s=10" group-title="Live TV / Turkish",TRT AVAZ ᴴᴰ
+https://tv-trtavaz.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 tvg-name="TRT Diyanet ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv7C0CTPIsIQGT-f6fyyyj_zEwHW7UtVY19TBXiRm7UA&s=10" group-title="Live TV / Turkish",TRT Diyanet ᴴᴰ
+http://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TRT Haber ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRduwBlxJ6SQLTeW1GT1iPe98J8cji1FXL2dbKEFsp9lg&s=10" group-title="Live TV / Turkish",TRT Haber ᴴᴰ
+https://tv-trthaber.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 tvg-name="TRT MUZIK ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRejjDef7GmRbVd0tmYxv7UIysbcIYG5c1q0x7YANE0UQ&s=10" group-title="Live TV / Turkish",TRT MUZIK ᴴᴰ
+https://tv-trtmuzik.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 tvg-name="TRT MÜZİK" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIntKhII7uA-hy24RQsKQxDDz3niREopSZ8-fCHU6iQw&s=10" group-title="Live TV / Turkish",TRT MÜZİK
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT TURK ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjo7LgZaZ1STrEuXzvcJoD_w_aEq-p90OMBUAdltS73eR1xItneNwHeBQ&s=10" group-title="Live TV / Turkish",TRT TURK ᴴᴰ
+https://tv-trtturk.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 tvg-name="TRT World ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsG-HnPp5bwnpcXg8OcXJ7uChu6u1QbW2LXFIVWT8lqg&s=10" group-title="Live TV / Turkish",TRT World ᴴᴰ
+https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
+#EXTINF:-1 tvg-name="13Days 13Nights 2026" tvg-logo="https://pathefilms-site-prod.s3.eu-west-3.amazonaws.com/media/cache/cover/2025/05/07/19ebe671-f2f6-47eb-85c3-b51a552b3f14-13-jours-13-nuits-generique-inter-120x160-page-1.jpg/950c568fa7a9b954718cfdad5479b80d" group-title="Movies / General",13Days 13Nights 2026
+http://130.193.166.118/sss/EnglishMovies1/2025/13Days13Nights-NoSub.mp4
+#EXTINF:-1 tvg-name="Apex 2026" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/0d/Apex_poster.jpg/1280px-Apex_poster.jpg" group-title="Movies / General",Apex 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/Apex-NoSub.mp4
+#EXTINF:-1 tvg-name="Behind The Line Escape To Dunkirk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXo031-UDAOsnh4qw8beIUV8IBUU3Plqe6sjCyWMl_bQ&s=10" group-title="Movies / General",Behind The Line Escape To Dunkirk
+http://130.193.165.194/Flussonic247/EnglishMovies1/2020/BehindTheLineEscapeToDunkirk-NoSub.mp4
+#EXTINF:-1 tvg-name="Cowboys And Aliens 2011" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2L_RVPAIspJ1yJaDoiSw8K583FwCU-ESndyy7SjP3Q&s=10" group-title="Movies / General",Cowboys And Aliens 2011
+http://classicvod.zinamedia.net/hls/Movie-A8000/Kurdish/Cowboys-And-Aliens/Cowboys-And-Aliens.mp4/index.m3u8
+#EXTINF:-1 tvg-name="Eight Below 2006" tvg-logo="https://m.media-amazon.com/images/I/71tz10Tr1kL._AC_UF894,1000_QL80_FMwebp_.jpg" group-title="Movies / General",Eight Below 2006
+http://classicvod.zinamedia.net/hls/Movie-A8000/Kurdish/Eight-Below/Eight-Below.mp4/index.m3u8
+#EXTINF:-1 tvg-name="Enemy at the gates 2001" tvg-logo="https://c7.alamy.com/comp/F6K4GW/release-date-march-16-2001-movie-title-enemy-at-the-gates-studio-paramount-F6K4GW.jpg" group-title="Movies / General",Enemy at the gates 2001
+http://classicvod.zinamedia.net/hls/Movie-A8000/Kurdish/Enemy-At-The-Gates/Enemy-At-The-Gates.mp4/index.m3u8
+#EXTINF:-1 tvg-name="Enola Holmes3 2026" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/caf40103-9aa7-4bf6-adf2-b42102f5ba7b/dmctndl-15ba527d-ab5d-40eb-a9e6-0a3cfee5439c.png/v1/fill/w_894,h_894/enola_holmes_3_2026_dvd_case_by_newsholan_v2_dmctndl-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTIwMCIsInBhdGgiOiIvZi9jYWY0MDEwMy05YWE3LTRiZjYtYWRmMi1iNDIxMDJmNWJhN2IvZG1jdG5kbC0xNWJhNTI3ZC1hYjVkLTQwZWItYTllNi0wYTNjZmVlNTQzOWMucG5nIiwid2lkdGgiOiI8PTEyMDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.neMwRVUbDDIRdGACYmeSXoPBvJemGd0LqWyffCodjGc" group-title="Movies / General",Enola Holmes3 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/EnolaHolmes3-NoSub.mp4
+#EXTINF:-1 tvg-name="Humint 2026 🎬" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQClvX2yV6dWKkI_mIi_BsjTq6PdNyIYwK0HyHbTpLfXw&s=10" group-title="Movies / General",Humint 2026 🎬
+http://130.193.166.118/sss/EnglishMovies1/2026/Humint-NoSub.mp4
+#EXTINF:-1 tvg-name="Just Breathe 2025" tvg-logo="https://www.wog.ch/nas/cover_xl/br/br_justbreathe2025.jpg" group-title="Movies / General",Just Breathe 2025
+http://130.193.166.118/sss/EnglishMovies1/2025/JustBreathe-NoSub.mp4
+#EXTINF:-1 tvg-name="Midway" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOTBdCizStCDl5CFLpAAOAdtxiBboRHNDni1oHSxsl6w&s=10" group-title="Movies / General",Midway
+http://130.193.165.194/Flussonic247/EnglishMovies1/2019/Midway-NoSub.mp4
+#EXTINF:-1 tvg-name="MUTINY 2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrkBEzGVa4ihNy0KKLgW88CISRp97UiZibUInJvBGRQg&s=10" group-title="Movies / General",MUTINY 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/Mutiny-NoSub.mp4
+#EXTINF:-1 tvg-name="my dearest assassin 2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXkO8kdj2Ydi7Df7kX_sNguecfvmaL26_gCZAtJm6yKA&s=10" group-title="Movies / General",my dearest assassin 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/MyDearestAssassin-NoSub.mp4
+#EXTINF:-1 tvg-name="Nightbooks 2026" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8e/Nightbooks_film_poster.jpg" group-title="Movies / General",Nightbooks 2026
+http://130.193.165.194/Flussonic247/EnglishMovies1/2021/Nightbooks-NoSub.mp4
+#EXTINF:-1 tvg-name="obsession 2025" tvg-logo="https://www.goldenpages.uz/afisha-file/images/movie/10355286/preview.jpg" group-title="Movies / General",obsession 2025
+http://130.193.166.118/sss/EnglishMovies1/2025/Obsession-NoSub.mp4
+#EXTINF:-1 tvg-name="Pretty Lethal 2026" tvg-logo="https://wevegotbackissues.com/wp-content/uploads/2026/03/1000067463.jpg" group-title="Movies / General",Pretty Lethal 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/PrettyLethal-NoSub.mp4
+#EXTINF:-1 tvg-name="remarkably bright creatures 2026" tvg-logo="https://popentertainmentblog.com/wp-content/uploads/2026/05/remarkably_bright_creatures_350.jpg" group-title="Movies / General",remarkably bright creatures 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/RemarkablyBrightCreatures-NoSub.mp4
+#EXTINF:-1 tvg-name="The death of Robin Hood" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5WAqdHmCctKMDnjGIXBNMJqYh-lvpiKSDFW6lgZ6mUA&s=10" group-title="Movies / General",The death of Robin Hood
+http://aqage.goldcamel4k.com/movie/THZHR24/QU1XB6N/1464760.mp4
+#EXTINF:-1 tvg-name="The Expendables 2 2012" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/ed/The_Expendables_2_poster.jpg" group-title="Movies / General",The Expendables 2 2012
+http://classicvod.zinamedia.net/hls/Movie-A8000/Kurdish/The-Expendables-2/The-Expendables-2.mp4/index.m3u8
+#EXTINF:-1 tvg-name="The Mummy 2026" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/dc/Lee_Cronin%27s_The_Mummy.jpg" group-title="Movies / General",The Mummy 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/TheMummy-NoSub.mp4
+#EXTINF:-1 tvg-name="The Tiger" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScUM-Unl0c8jMiMoA_8QJ2E5ZSbWdPDtwih2G2xpuvlw&s=10" group-title="Movies / General",The Tiger
+http://130.193.166.118/sss/EnglishMovies1/2025/TheTiger-NoSub.mp4
+#EXTINF:-1 tvg-name="Zoo topia2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt64nM5j6wX2SBFovlFkLl1KBxlifgbUQapnPdhk3Dgg&s=10" group-title="Movies / General",Zoo topia2
+http://130.193.166.118/sss/EnglishMovies1/2025/Zootopia2-NoSub.mp4
+#EXTINF:-1 tvg-name="Agent Zero 2025" tvg-logo="https://m.media-amazon.com/images/I/811I+w3Dy-L._SL1500_.jpg" group-title="Movies / film",Agent Zero 2025
+http://130.193.166.118/sss/EnglishMovies1/2025/AgentZero-NoSub.mp4
+#EXTINF:-1 tvg-name="brothers under fire 2026" tvg-logo="https://m.media-amazon.com/images/M/MV5BZDYwZjZiYWItMWVlYi00NzVmLThmNDYtMjQzZDExYzI5ZmQ4XkEyXkFqcGc@._V1_.jpg" group-title="Movies / film",brothers under fire 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/BrothersUnderFire-NoSub.mp4
+#EXTINF:-1 tvg-name="Chum 2026" tvg-logo="https://m.media-amazon.com/images/M/MV5BNGU5MmViODEtM2I4Yi00M2Y4LWI5OGYtNThiNjA2NmRjM2I5XkEyXkFqcGc@._V1_.jpg" group-title="Movies / film",Chum 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/Chum-NoSub.mp4
+#EXTINF:-1 tvg-name="Dirty Hands 2026" tvg-logo="https://i0.wp.com/aftercredits.com/wp-content/uploads/2026/04/DirtyHandsPoster.jpg?resize=236%2C350&ssl=1" group-title="Movies / film",Dirty Hands 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/DirtyHands-NoSub.mp4
+#EXTINF:-1 tvg-name="Fuze 2025" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/92/Fuze_poster.jpeg" group-title="Movies / film",Fuze 2025
+http://130.193.166.118/sss/EnglishMovies1/2025/Fuze-NoSub.mp4
+#EXTINF:-1 tvg-name="GoKarts 2020" tvg-logo="https://decine21.com/img/upload/obras/go-karts-41620/src/go-karts-41620-c.jpg" group-title="Movies / film",GoKarts 2020
+http://130.193.165.194/Flussonic247/EnglishMovies1/2020/GoKarts-NoSub.mp4
+#EXTINF:-1 tvg-name="Greenland 2: Migration" tvg-logo="https://image.tmdb.org/t/p/w185/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg" group-title="Movies / film",Greenland 2: Migration
+http://130.193.166.118/sss/EnglishMovies1/2026/SevenSnipers-NoSub.mp4
+#EXTINF:-1 tvg-name="Killing Faith 2026" tvg-logo="https://media.the-numbers.com/images/movie-posters/Killing-Faith-(Unkn).jpg" group-title="Movies / film",Killing Faith 2026
+http://130.193.166.118/sss/EnglishMovies1/2025/KillingFaith-NoSub.mp4
+#EXTINF:-1 tvg-name="Michael 2026" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/37/Michael_%282026_film_poster%29.png" group-title="Movies / film",Michael 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/Michael-NoSub.mp4
+#EXTINF:-1 tvg-name="starbright 2026" tvg-logo="https://media.the-numbers.com/images/movie-posters/Starbright-(2025).jpg" group-title="Movies / film",starbright 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/Starbright-NoSub.mp4
+#EXTINF:-1 tvg-name="the punisher one last kill 2026" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a0/The_Punisher_One_Last_Kill_poster.jpg/1280px-The_Punisher_One_Last_Kill_poster.jpg" group-title="Movies / film",the punisher one last kill 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/ThePunisherOneLastKill-NoSub.mp4
+#EXTINF:-1 tvg-name="The Punisher: One Last 2026" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a0/The_Punisher_One_Last_Kill_poster.jpg" group-title="Movies / film",The Punisher: One Last 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/ThePunisherOneLastKill-NoSub.mp4
+#EXTINF:-1 tvg-name="The Wildman of Shaggy 2025" tvg-logo="https://images.fandango.com/ImageRenderer/400/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/241056/2025_03_13-The_Wildman_Of_Shaggy_Creek-One_Sheet_Main-27x40.jpg" group-title="Movies / film",The Wildman of Shaggy 2025
+http://130.193.166.118/sss/EnglishMovies1/2025/TheWildmanOfShaggyCreek-NoSub.mp4
+#EXTINF:-1 tvg-name="The WomanIn TheWhite Car 2026" tvg-logo="https://www.flickeringmyth.com/wp-content/uploads/2022/10/The-Woman-in-the-White-Car-3.jpg" group-title="Movies / film",The WomanIn TheWhite Car 2026
+http://130.193.166.118/sss/EnglishMovies1/2025/TheWomanInTheWhiteCar-NoSub.mp4
+#EXTINF:-1 tvg-name="tom clancy's jack ryan ghostwar 2026" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f2/Jack_Ryan%2C_Ghost_War_poster.jpeg" group-title="Movies / film",tom clancy's jack ryan ghostwar 2026
+http://130.193.166.118/sss/EnglishMovies1/2026/TomClancysJackRyanGhostWar-NoSub.mp4
+#EXTINF:-1 tvg-name="Wicked: For Good 2025" tvg-logo="https://img.vwassets.com/paradiso.nz/vertical_646a9560-ea7c-45f4-837a-70a1a748f21d.jpg" group-title="Movies / film",Wicked: For Good 2025
+http://130.193.166.118/sss/EnglishMovies1/2025/WickedForGood--NoSub.mp4
+#EXTINF:-1 tvg-name="ئەنیشتاین وەرزی  1" tvg-logo="https://i.postimg.cc/N05CQ9df/file-00000000254c81f4999e6ab6a88467b9.png" group-title="Series / General",ئەنیشتاین وەرزی  1
+https://vz-436f3b70-ee3.b-cdn.net/33d84127-0d50-4fa7-9f57-fcadd4b8d373/playlist.m3u8
+#EXTINF:-1 tvg-name="ئەنیشتاین وەرزی  2" tvg-logo="https://i.postimg.cc/N05CQ9df/file-00000000254c81f4999e6ab6a88467b9.png" group-title="Series / General",ئەنیشتاین وەرزی  2
+https://vz-436f3b70-ee3.b-cdn.net/c1443ea6-e337-4338-965f-2503b75e58ad/playlist.m3u8
+#EXTINF:-1 tvg-name="onetest" tvg-logo="https://alwanlive.stream/?channel=14&server=1" group-title="YouTube / General",onetest
+https://alwanlive.stream/?channel=14&server=1
+#EXTINF:-1 tvg-name="Dangi Gali Kurdistan" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Dangi Gali Kurdistan
+https://a10.asurahosting.com:9470/radio.mp3
+#EXTINF:-1 tvg-name="Dangi Gorran FM" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Dangi Gorran FM
+https://radio.host247.net/dgoran
+#EXTINF:-1 tvg-name="Dangi Islam" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Dangi Islam
+https://radio.host247.net/dislam
+#EXTINF:-1 tvg-name="Dangi Kurdi FM" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Dangi Kurdi FM
+https://fm.host247.net/kurde
+#EXTINF:-1 tvg-name="Kirkuk FM" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Kirkuk FM
+https://video1.getstreamhosting.com:8154/stream
+#EXTINF:-1 tvg-name="Kurdish Radio" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Kurdish Radio
+https://a12.asurahosting.com/listen/kurdish_radio/radio.mp3
+#EXTINF:-1 tvg-name="Play Radio" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Play Radio
+https://playradiokurdistanstream.com/stream
+#EXTINF:-1 tvg-name="Radio Shafaq" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Radio Shafaq
+https://radio.shafaq.com/kurdish
+#EXTINF:-1 tvg-name="Radio Sunnat FM" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Radio Sunnat FM
+https://a1.asurahosting.com:9380/radio.mp3
+#EXTINF:-1 tvg-name="Speda FM" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",Speda FM
+https://radio.host247.net/spedafm
+#EXTINF:-1 tvg-name="Sumer FM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGQcxbpb0-5syrE1McPWbdyawNc7dNQtdIuVsJ1zAa-g&s=10" group-title="Radio / General",Sumer FM
+https://l3.itworkscdn.net/itwaudio/9012/stream
+#EXTINF:-1 tvg-name="رمضان شكور" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / General",رمضان شكور
+http://r4.tarat.com:8124/index.html/stream
+#EXTINF:-1 tvg-name="Hawa Dijlah Radio" tvg-logo="https://i.postimg.cc/JzX5dYvf/20260712-200922.png" group-title="Radio / Kurdish",Hawa Dijlah Radio
+https://listen.radioking.com/radio/96766/stream/136027
+#EXTINF:-1 tvg-name="Radio syz kurdi" tvg-logo="https://i.postimg.cc/528vMpK0/20260814-000341.png" group-title="Radio / Kurdish",Radio syz kurdi
+https://stream.zeno.fm/zwgvp0uhnuovv/radiosyz.fm
+#EXTINF:-1 tvg-name="Rudaw FM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwV0JqskV0LlPsKIRh4Mr6vpM-BFgTXvb-txHamHYrTQ&s" group-title="Radio / Kurdish",Rudaw FM
+https://radio.rudaw.net/stream/live
